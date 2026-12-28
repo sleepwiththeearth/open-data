@@ -1,0 +1,28 @@
+column_number,variable_name,data_type,description
+1,view_rank,integer,Ordinal rank 1-50 by cumulative YouTube views.
+2,subtype,categorical,"Baby audio subtype (Baby White Noise, Shushing, Vacuum/Hairdryer, Womb, etc.)."
+3,video_id,string,11-character YouTube video identifier.
+4,title,string,Verbatim public YouTube video title.
+5,channel,string,YouTube channel name.
+6,views,integer,Cumulative public view count at snapshot.
+7,duration_sec,integer,Published video duration in seconds.
+8,url,string,Canonical YouTube watch URL.
+9,measured_color,categorical,Measured noise colour from spectral slope.
+10,slope_100_8000_db_oct,float,Spectral slope across 100 Hz to 8 kHz in dB/octave.
+11,r2_100_8000,float,Power-law spectral slope R^2 fit.
+12,spectral_centroid_hz,float,Spectral centroid frequency in Hz.
+13,aw_2k_5k_pct,float,A-weighted energy percentage in 2-5 kHz band.
+14,aw_4k_8k_pct,float,A-weighted energy percentage in 4-8 kHz band.
+15,aw_2k_8k_pct,float,A-weighted energy percentage in 2-8 kHz band.
+16,aw_lt_500_pct,float,A-weighted energy percentage below 500 Hz.
+17,integrated_lufs,float,Integrated playback loudness in LUFS.
+18,lra_lu,float,Loudness range in LU.
+19,true_peak_dbtp,float,True peak level in dBTP.
+20,crest_db,float,Crest factor in dB.
+21,max_1s_jump_db,float,Maximum 1-second loudness jump in dB within sampled window.
+22,has_tonal_spike,boolean,Whether a prominent narrowband tonal motor whine/spike was detected.
+23,max_tonal_prom_db,float,Prominence of strongest narrowband tonal spike in dB.
+24,max_tonal_hz,float,Center frequency of strongest tonal spike in Hz.
+25,verified_loop_under_90s,boolean,Verified short repeating audio loop under 90 seconds.
+26,verified_loop_period_sec,float,Measured loop period in seconds.
+27,loop_wav_corr,float,Waveform autocorrelation coefficient at detected loop period.

@@ -1,0 +1,32 @@
+column_number,variable_name,data_type,description
+1,rank,string,"Ordinal rank 1-25 by US App Store rating count, plus disclosed Ref* author benchmark row excluded from Top-25 math."
+2,app_name,string,Public US App Store app name.
+3,developer,string,Listed App Store developer.
+4,track_id,integer,Numeric Apple App Store track identifier.
+5,us_ratings,integer,Total US App Store rating count at snapshot.
+6,avg_rating,float,Average US App Store star rating.
+7,age_rating,string,"Apple App Store age rating (e.g., 4+, 17+)."
+8,upfront_usd,float,Upfront App Store price in USD.
+9,annual_usd,float (nullable),Standard annual subscription price in USD when offered.
+10,max_iap_usd,float,Maximum listed In-App Purchase price in USD.
+11,pricing_model,categorical,Primary pricing model classification.
+12,top_iap_label,string,Verbatim label of highest listed IAP tier.
+13,size_mib,float,Installed app binary size in MiB.
+14,tier_num,integer,"Numeric privacy tier (0=Not Provided, 1=Tracks You/Ads ... 5=Zero Data Collected)."
+15,tier_label,categorical,Human-readable privacy tier label.
+16,tracks_you,boolean,Declares Apple Data Used to Track You.
+17,linked_to_you,boolean,Declares Apple Data Linked to You.
+18,not_linked_to_you,boolean,Declares Apple Data Not Linked to You.
+19,data_not_collected,boolean,Declares Apple Data Not Collected.
+20,not_provided,boolean,Developer has not provided Apple Privacy Details.
+21,has_third_party_ads,boolean,Declares Third-Party Advertising purpose.
+22,has_location,boolean,Declares Location data collection.
+23,has_contact_info,boolean,Declares Contact Info collection.
+24,has_identifiers,boolean,Declares Identifiers collection.
+25,mentions_volume_safety_feature,boolean,Storefront listing mentions an active volume safety or dB warning feature.
+26,mentions_low_volume_guidance,boolean,Storefront listing mentions low-volume or safe-distance nursery guidance.
+27,mentions_loud_womb_claim,boolean,Storefront listing invokes loud-womb sound claims.
+28,mentions_offline_or_airplane,boolean,Storefront listing mentions offline or Airplane Mode playback.
+29,mentions_fade_out,boolean,Storefront listing mentions gradual fade-out timer.
+30,detail_str,string,Complete parsed Apple PrivacyType purpose and category string.
+31,store_url,string,Canonical US Apple App Store URL.

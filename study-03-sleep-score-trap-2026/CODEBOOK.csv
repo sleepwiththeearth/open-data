@@ -1,0 +1,14 @@
+column_number,variable_name,data_type,description
+1,Hardware Era,string,"Device generation / publication timeframe (e.g., 2024-2025)."
+2,Device,string,Consumer wearable model and algorithm version tested.
+3,Form Factor,categorical,"Wearable form factor (Smartwatch, Smart Ring, Fitness Band)."
+4,Study,string,Peer-reviewed validation study authors and year.
+5,Journal,string,Publishing academic journal.
+6,Sample (n),string,Number of participants or nights in the clinical PSG validation study.
+7,Sleep Sensitivity (%),string,Reported sensitivity for detecting true PSG sleep epochs.
+8,Wake Specificity (%),string,Reported specificity for detecting true PSG wake epochs.
+9,Missed Wake Epochs (%),string,Share of true wake epochs misclassified as sleep (100% minus wake specificity).
+10,Stage Cohen Kappa,string,Reported multi-stage sleep classification Cohen's kappa or PABAK.
+11,Agreement Band,string,Qualitative Landis-Koch / reported agreement band.
+12,TST Bias / Stage Agreement,string,Reported total sleep time bias or stage accuracy summary.
+13,Notes,string,Methodological context and epoch counts from the underlying clinical paper.

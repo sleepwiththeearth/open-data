@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use these datasets or findings, please cite this repository and the corresponding Zenodo DOI / canonical study URL."
+type: dataset
+title: "Sleep with the Earth: Open Sleep Research Datasets (2026)"
+authors:
+  - family-names: "Bilsborough"
+    given-names: "Daniel"
+    orcid: "https://orcid.org/0009-0004-1205-9189"
+    affiliation: "Sleep with the Earth"
+url: "https://sleepwiththeearth.com/"
+license: "CC-BY-4.0"
+date-released: "2026-12-28"
+keywords:
+  - sleep apps
+  - mobile privacy
+  - App Store privacy labels
+  - white noise
+  - brown noise
+  - YouTube sleep audio
+  - consumer sleep trackers
+  - infant white noise
+  - 432 Hz
+  - Schumann resonance
+references:
+  - type: dataset
+    title: "2026 Sleep App Audit: 96% Collect Data, 52% Declare Third-Party Ads, and Paying More Does Not Buy Privacy (v1.2)"
+    authors:
+      - family-names: "Bilsborough"
+        given-names: "Daniel"
+        orcid: "https://orcid.org/0009-0004-1205-9189"
+    doi: "10.5281/zenodo.25438141"
+    url: "https://sleepwiththeearth.com/sleep-app-privacy-study-2026"
+    year: 2026
+  - type: dataset
+    title: "2026 YouTube White Noise Audit: None of the Top 15 White Noise Sleep Tracks Are White Noise"
+    authors:
+      - family-names: "Bilsborough"
+        given-names: "Daniel"
+        orcid: "https://orcid.org/0009-0004-1205-9189"
+    doi: "10.5281/zenodo.25405328"
+    url: "https://sleepwiththeearth.com/youtube-white-noise-audit-2026"
+    year: 2026
+  - type: dataset
+    title: "2026 Sleep Tracker Audit: Why Consumer Wearables Miss Over Half of Awake Time and How Bad Morning Scores Trigger Fatigue"
+    authors:
+      - family-names: "Bilsborough"
+        given-names: "Daniel"
+        orcid: "https://orcid.org/0009-0004-1205-9189"
+    doi: "10.5281/zenodo.25409546"
+    url: "https://sleepwiththeearth.com/sleep-score-trap-2026"
+    year: 2026
+  - type: dataset
+    title: "Is White Noise Bad for Babies? 2026 Audit of 25 Baby Sleep Apps and 50 YouTube Tracks"
+    authors:
+      - family-names: "Bilsborough"
+        given-names: "Daniel"
+        orcid: "https://orcid.org/0009-0004-1205-9189"
+    doi: "10.5281/zenodo.25545319"
+    url: "https://sleepwiththeearth.com/baby-white-noise-audit-2026"
+    year: 2026
+  - type: dataset
+    title: "Are YouTube 432 Hz, 528 Hz, and 7.83 Hz Sleep Videos Actually Real? (810M-View Audit)"
+    authors:
+      - family-names: "Bilsborough"
+        given-names: "Daniel"
+        orcid: "https://orcid.org/0009-0004-1205-9189"
+    doi: "10.5281/zenodo.25677181"
+    url: "https://sleepwiththeearth.com/youtube-frequency-audit-2026"
+    year: 2026

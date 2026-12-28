@@ -1,0 +1,63 @@
+column_number,variable_name,data_type,description
+1,overall_view_rank,integer,Overall rank 1-60 by cumulative YouTube views across all four frequency cohorts.
+2,cohort,categorical,"Target frequency cohort (432hz, 528hz, 136hz, 783hz)."
+3,cohort_rank,integer,Rank within target frequency cohort by views.
+4,video_id,string,11-character YouTube video identifier.
+5,title,string,Verbatim public YouTube video title.
+6,channel,string,YouTube channel name.
+7,views,integer,Cumulative public view count at audit snapshot.
+8,duration_sec,integer,Published video duration in seconds.
+9,url,string,Canonical YouTube watch URL.
+10,slice_sec,float,Length of analyzed audio slice in seconds.
+11,tier,categorical,Verification tier summarizing whether claimed frequency/tuning is present.
+12,verdict,categorical,Machine-coded acoustic verification verdict.
+13,verified_target_hz,boolean,Whether claimed target frequency/tuning was verified in audio.
+14,verdict_reason,string,Short technical code explaining the acoustic verdict.
+15,duplicate_cluster,string,Identifier for matched duplicate backing-track clusters across channels.
+16,has_medical_or_miracle_claim,boolean,Whether video title/metadata makes explicit medical or miracle healing claims.
+17,claims_binaural,boolean,Whether title/metadata claims binaural beats.
+18,claims_isochronic,boolean,Whether title/metadata claims isochronic tones.
+19,claims_pure_tone_or_drone,boolean,Whether title/metadata claims a pure tone or continuous drone.
+20,direct_tone_present,boolean,Whether a direct narrowband spectral peak at the target frequency was detected.
+21,direct_tone_peak_hz,float,Measured peak frequency near the claimed target tone in Hz.
+22,direct_tone_prom_db,float,Spectral prominence of the target tone peak in dB.
+23,rival_440_present,boolean,Whether standard A4=440 Hz tuning peak was detected.
+24,rival_440_peak_hz,float,Measured peak frequency near 440 Hz in Hz.
+25,rival_440_prom_db,float,Spectral prominence near 440 Hz in dB.
+26,is_tonal,boolean,Whether track contains prominent harmonic/tonal musical peaks.
+27,n_tonal_peaks,integer,Count of detected tonal spectral peaks.
+28,dominant_peak_hz,float,Strongest tonal peak frequency in Hz.
+29,dominant_peak_prom_db,float,Prominence of strongest tonal peak in dB.
+30,tuning_cents_vs_440,float,Estimated musical tuning deviation in cents relative to A4=440 Hz (A4=432 Hz is -31.77 cents).
+31,a4_est_hz,float,Estimated A4 reference tuning frequency in Hz.
+32,tuning_concentration,float,Circular concentration metric (0-1) of harmonic tuning consistency.
+33,top_3_peaks_hz,string,Top three detected spectral peaks with prominence in dB.
+34,lr_corr,float,Left/right stereo channel correlation coefficient.
+35,side_to_mid_db,float,Stereo side-to-mid energy ratio in dB.
+36,is_effectively_mono,boolean,Whether stereo separation is too small to carry true binaural beats.
+37,binaural_783_detected,boolean,Whether a ~7.83 Hz stereo L/R carrier frequency offset was detected.
+38,binaural_783_beat_hz,float,Measured L/R carrier offset near 7.83 Hz.
+39,binaural_any_detected,boolean,Whether any clean binaural L/R frequency offset was detected.
+40,binaural_any_beat_hz,float,Measured strongest binaural L/R offset frequency in Hz.
+41,am_783_detected,boolean,Whether ~7.83 Hz amplitude modulation was detected.
+42,am_783_peak_hz,float,Measured AM peak frequency near 7.83 Hz.
+43,am_783_prom_db,float,Spectral prominence of ~7.83 Hz AM envelope peak in dB.
+44,am_783_depth_pct,float,Estimated ~7.83 Hz amplitude modulation depth (%).
+45,monaural_783_detected,boolean,Whether ~7.83 Hz monaural beat was detected.
+46,monaural_783_beat_hz,float,Measured monaural beat frequency near 7.83 Hz.
+47,dsb_sc_783_detected,boolean,Whether ~7.83 Hz double-sideband suppressed-carrier modulation was detected.
+48,am_strongest_hz,float,Strongest overall envelope modulation frequency in Hz.
+49,am_strongest_prom_db,float,Prominence of strongest envelope modulation peak in dB.
+50,am_strongest_depth_pct,float,Depth (%) of strongest envelope modulation.
+51,direct_783_detected,boolean,Whether direct sub-audible 7.83 Hz energy was detected.
+52,binaural_claim_failed,boolean,Whether a video claiming binaural beats lacked detectable stereo carrier offset.
+53,binaural_claim_is_mono,boolean,Whether a video claiming binaural beats was effectively mono.
+54,aw_2k_5k_pct,float,A-weighted energy percentage in the 2-5 kHz band.
+55,integrated_lufs,float,Integrated loudness in LUFS.
+56,lra_lu,float,Loudness range in LU.
+57,true_peak_dbtp,float,True peak level in dBTP.
+58,max_1s_jump_db,float,Maximum 1-second loudness jump in dB.
+59,loop_detected,boolean,Whether a repeating short audio loop was detected.
+60,loop_period_sec,float,Detected loop period in seconds.
+61,loop_corr_r,float,Waveform correlation at detected loop lag.
+62,loop_peak_prom,float,Autocorrelation peak prominence for loop detection.

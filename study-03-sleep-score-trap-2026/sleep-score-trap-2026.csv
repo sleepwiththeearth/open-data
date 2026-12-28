@@ -1,0 +1,14 @@
+Hardware Era,Device,Form Factor,Study,Journal,Sample (n),Sleep Sensitivity (%),Wake Specificity (%),Missed Wake Epochs (%),Stage Cohen Kappa,Agreement Band,TST Bias / Stage Agreement,Notes
+2024-2025,Oura Ring Gen 3 (OSSA 2.0),Smart Ring,Svensson et al. (2024),Sleep Medicine,96,94.4% to 94.5%,73.0% to 74.6%,26.2% (mid),N/R (PABAK 0.84),PABAK 0.83-0.84,No sig. diff.,"Multi-night ambulatory PSG (421,045 epochs); 26.2% missed wake is midpoint of 73.0%-74.6% specificity."
+2024-2025,Oura Ring Gen 3 (Inpatient),Smart Ring,Robbins et al. (2024),Sensors,35,94.4%,68.6%,31.4%,0.65,Substantial,4-stage PSG,Brigham and Women's Hospital inpatient PSG validation (PMC11511193).
+2024-2025,Apple Watch Series 8 (Inpatient),Smartwatch,Robbins et al. (2024),Sensors,35,95.0%,57.0%,43.0%,0.60,Moderate,4-stage PSG,Brigham and Women's Hospital inpatient PSG validation (PMC11511193).
+2024-2025,Apple Watch Series 8,Smartwatch,Schyvens et al. (2025),SLEEP Advances,20,96.3%,52.2%,47.8%,0.53,Moderate,+19.6 min,Table 7 exact means (PMC12038347); highest 4-stage kappa among 6 wrist wearables in Schyvens et al.
+2024-2025,Fitbit Sense,Smartwatch,Schyvens et al. (2025),SLEEP Advances,37,93.3%,48.8%,51.2%,0.42,Moderate,+6.3 min,Table 7 exact means; wake specificity SD +/-20.67%.
+2024-2025,Fitbit Charge 5,Fitness Band,Schyvens et al. (2025),SLEEP Advances,39,91.7%,47.5%,52.5%,0.41,Moderate,+11.1 min,Table 7 exact means; wake specificity SD +/-17.37%.
+2024-2025,WHOOP 4.0,Wrist Strap,Schyvens et al. (2025),SLEEP Advances,40,93.6%,40.1%,59.9%,0.37,Fair,+24.5 min,Table 7 exact means; 4-stage kappa 0.37 +/- 0.16.
+2024-2025,Withings ScanWatch,Hybrid Watch,Schyvens et al. (2025),SLEEP Advances,41,94.3%,31.1%,68.9%,0.22*,Fair (3-stage*),+39.9 min,Table 7 exact means; *3-stage scoring only (no REM stage reported).
+2024-2025,Garmin Vivosmart 4,Fitness Band,Schyvens et al. (2025),SLEEP Advances,25,95.9%,29.4%,70.6%,0.21,Fair,+38.4 min,Table 7 exact means; missed 70.6% of true awake epochs (+38.4 min TST bias).
+2022 Baseline,Oura Ring Gen 2,Smart Ring,Miller et al. (2022),Sensors,53,94.0%,57.0%,43.0%,0.43,Moderate,61% stage agr.,Prior-gen hardware baseline (PMC9412437); 2-state kappa 0.51.
+2022 Baseline,WHOOP 3.0,Wrist Strap,Miller et al. (2022),Sensors,53,90.0%,56.0%,44.0%,0.44,Moderate,60% stage agr.,Prior-gen hardware baseline; 2-state kappa 0.44.
+2022 Baseline,Garmin Forerunner 245,Sports Watch,Miller et al. (2022),Sensors,53,98.0%,27.0%,73.0%,0.25,Fair,50% stage agr.,Prior-gen hardware baseline; 2-state kappa 0.35.
+2022 Baseline,Apple Watch Series 6,Smartwatch,Miller et al. (2022),Sensors,53,97.0%,26.0%,74.0%,0.20*,Slight (3-stage*),53% stage agr.,Prior-gen pre-watchOS 9 baseline; *3-stage scoring (Deep+REM merged).

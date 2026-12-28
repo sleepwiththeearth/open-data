@@ -1,0 +1,18 @@
+column_number,variable_name,data_type,description
+1,Rank (by Views),integer,Ordinal rank from 1 to 50 by cumulative YouTube view count at audit snapshot.
+2,Video Title,string,Verbatim public YouTube video title.
+3,Channel,string,YouTube channel name.
+4,YouTube ID,string,11-character YouTube video identifier.
+5,YouTube URL,string,Canonical YouTube watch URL.
+6,Views,integer,Cumulative public view count at audit snapshot.
+7,Duration (Hours),float,Published video duration in hours.
+8,Claimed Colour,categorical,"Noise colour claimed in the video title (White, Pink, Brown)."
+9,Measured Colour,categorical,Measured noise colour classified from 100 Hz to 8 kHz spectral slope.
+10,Title Match Status,categorical,Whether claimed colour matches measured spectral colour.
+11,"Spectral Slope (100Hz-8kHz, dB/oct)",float,Linear power-law spectral slope across 100 Hz to 8 kHz in dB per octave.
+12,Power-Law Fit (R2),float,Coefficient of determination (R^2) for the log-log spectral slope fit.
+13,Ear-Canal Harshness Band (2-5kHz A-Weighted %),float,Percentage of A-weighted acoustic energy falling in the 2 to 5 kHz ear-canal resonance band.
+14,Playback Loudness (LUFS),float,Integrated loudness of the sampled audio in LUFS.
+15,Short Loop Detected (<115s),boolean,Yes/No flag indicating a verified repeating audio loop under 115 seconds.
+16,Detected Loop Length (sec),float,Measured repeat period in seconds when autocorrelation detects a loop.
+17,Loop Correlation (Waveform r),float,Normalized waveform correlation coefficient at the detected repeat lag.
