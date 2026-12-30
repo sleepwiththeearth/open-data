@@ -1,7 +1,7 @@
 # Study #2: 2026 YouTube White Noise Acoustic Audit
 
 - **Canonical Study & PDF:** https://sleepwiththeearth.com/youtube-white-noise-audit-2026
-- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25405328 (Concept DOI: https://doi.org/10.5281/zenodo.25405327)
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25777514 (Concept DOI: https://doi.org/10.5281/zenodo.25405327)
 - **Author:** Daniel Bilsborough ([ORCID: 0009-0004-1205-9189](https://orcid.org/0009-0004-1205-9189))
 - **License:** CC BY 4.0
 

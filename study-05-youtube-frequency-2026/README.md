@@ -1,7 +1,7 @@
 # Study #5: 2026 YouTube Frequency Audit (432 Hz, 528 Hz, 136.1 Hz, 7.83 Hz)
 
 - **Canonical Study & PDF:** https://sleepwiththeearth.com/youtube-frequency-audit-2026
-- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25677181 (Concept DOI: https://doi.org/10.5281/zenodo.25677180)
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25777551 (Concept DOI: https://doi.org/10.5281/zenodo.25677180)
 - **Author:** Daniel Bilsborough ([ORCID: 0009-0004-1205-9189](https://orcid.org/0009-0004-1205-9189))
 - **License:** CC BY 4.0
 

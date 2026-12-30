@@ -37,7 +37,7 @@ references:
       - family-names: "Bilsborough"
         given-names: "Daniel"
         orcid: "https://orcid.org/0009-0004-1205-9189"
-    doi: "10.5281/zenodo.25405328"
+    doi: "10.5281/zenodo.25777514"
     url: "https://sleepwiththeearth.com/youtube-white-noise-audit-2026"
     year: 2026
   - type: dataset
@@ -55,7 +55,7 @@ references:
       - family-names: "Bilsborough"
         given-names: "Daniel"
         orcid: "https://orcid.org/0009-0004-1205-9189"
-    doi: "10.5281/zenodo.25545319"
+    doi: "10.5281/zenodo.25777530"
     url: "https://sleepwiththeearth.com/baby-white-noise-audit-2026"
     year: 2026
   - type: dataset
@@ -64,6 +64,6 @@ references:
       - family-names: "Bilsborough"
         given-names: "Daniel"
         orcid: "https://orcid.org/0009-0004-1205-9189"
-    doi: "10.5281/zenodo.25677181"
+    doi: "10.5281/zenodo.25777551"
     url: "https://sleepwiththeearth.com/youtube-frequency-audit-2026"
     year: 2026

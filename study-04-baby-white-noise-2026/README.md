@@ -1,7 +1,7 @@
 # Study #4: 2026 Baby White Noise Audit (25 Apps & 50 YouTube Tracks)
 
 - **Canonical Study & PDF:** https://sleepwiththeearth.com/baby-white-noise-audit-2026
-- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25545319 (Concept DOI: https://doi.org/10.5281/zenodo.25545318)
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25777530 (Concept DOI: https://doi.org/10.5281/zenodo.25545318)
 - **Author:** Daniel Bilsborough ([ORCID: 0009-0004-1205-9189](https://orcid.org/0009-0004-1205-9189))
 - **License:** CC BY 4.0
 
